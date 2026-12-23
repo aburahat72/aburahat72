@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" role="img" aria-labelledby="title desc">
+  <title id="title">Software engineering — animated robotics banner</title>
+  <desc id="desc">A dark navy engineering console with a cyan and steel-blue robot, orbiting circuits and two project traces representing WebScout and ARFusion Commerce.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0C1827"/><stop offset=".55" stop-color="#101F31"/><stop offset="1" stop-color="#102B3C"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#31B3CF" stop-opacity=".19"/><stop offset="1" stop-color="#31B3CF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#A9C8D8"/><stop offset=".27" stop-color="#56788D"/><stop offset=".7" stop-color="#29495E"/><stop offset="1" stop-color="#193344"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#436981"/><stop offset="1" stop-color="#172B3E"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#06121F"/><stop offset="1" stop-color="#142D40"/>
+    </linearGradient>
+    <linearGradient id="electric">
+      <stop stop-color="#4D84DD"/><stop offset=".58" stop-color="#64D7E6"/><stop offset="1" stop-color="#B1F1F3"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18" fill="none" stroke="#79AEC3" stroke-opacity=".075" stroke-width=".7"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="224" rx="15"/></clipPath>
+    <clipPath id="visorClip"><path d="M672 90L686 80H762L776 90V131L764 143H684L672 131Z"/></clipPath>
+    <filter id="glow" x="-80%" y="-130%" width="260%" height="360%"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .orbit{transform-origin:724px 113px;animation:orbit 27s linear infinite}
+    .orbit-back{transform-origin:724px 113px;animation:orbit 38s linear infinite reverse}
+    .float{animation:float 5.5s ease-in-out infinite}
+    .eyes{transform-origin:724px 113px;animation:blink 6s ease-in-out infinite}
+    .visor-scan{animation:scan 4.5s linear infinite}
+    .pulse{animation:pulse 3.2s ease-in-out infinite}
+    .trace{stroke-dasharray:28 190;animation:trace 5s linear infinite}
+    .trace2{stroke-dasharray:18 150;animation:trace 6.6s linear infinite reverse}
+    .cursor{animation:cursor 1.25s steps(1,end) infinite}
+    @keyframes orbit{to{transform:rotate(360deg)}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    @keyframes blink{0%,43%,47%,89%,94%,100%{transform:scaleY(1)}45%,92%{transform:scaleY(.12)}}
+    @keyframes scan{0%,18%{transform:translateY(-17px);opacity:0}28%{opacity:.7}72%{opacity:.45}83%,100%{transform:translateY(51px);opacity:0}}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    @keyframes trace{to{stroke-dashoffset:-218}}
+    @keyframes cursor{0%,50%{opacity:1}51%,100%{opacity:0}}
+    @media(prefers-reduced-motion:reduce){.orbit,.orbit-back,.float,.eyes,.visor-scan,.pulse,.trace,.trace2,.cursor{animation:none}.visor-scan{opacity:0}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect x="1" y="1" width="958" height="224" rx="15" fill="url(#panel)"/>
+    <rect x="1" y="1" width="958" height="224" fill="url(#grid)"/>
+    <ellipse cx="724" cy="112" rx="235" ry="160" fill="url(#halo)"/>
+    <path d="M0 15H235M0 210H265L286 189H421M960 15H877L851 41H819M960 195H907L882 170H839" fill="none" stroke="#47748F" stroke-opacity=".48"/>
+    <path d="M0 15H235M421 189H286L265 210H0M960 15H877L851 41H819M960 195H907L882 170H839" class="trace" fill="none" stroke="#74DFE8" stroke-width="1.6" opacity=".7"/>
+    <g fill="#52768A">
+      <circle cx="235" cy="15" r="2.7"/><circle cx="421" cy="189" r="2.7"/><circle cx="819" cy="41" r="2.7"/><circle cx="839" cy="170" r="2.7"/>
+    </g>
+    <!-- Left: compact project console. All profile facts remain Markdown. -->
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <rect x="32" y="29" width="493" height="168" rx="10" fill="#0A1623" fill-opacity=".9" stroke="#35576D"/>
+      <path d="M32 55H525" stroke="#35576D"/>
+      <circle cx="47" cy="42" r="3.4" fill="#52768A"/><circle cx="59" cy="42" r="3.4" fill="#52768A"/><circle cx="71" cy="42" r="3.4" fill="#64D7E6" class="pulse"/>
+      <text x="91" y="45.5" font-family="Consolas,monospace" font-size="10.5" letter-spacing="1.2" fill="#9BB8C6">ENGINEERING WORKSPACE</text>
+      <path d="M51 78V174" stroke="#35576D" stroke-width="1.5"/>
+      <circle cx="51" cy="94" r="4.5" fill="#0A1623" stroke="#6DCEE2" stroke-width="1.6"/>
+      <circle cx="51" cy="152" r="4.5" fill="#0A1623" stroke="#6DCEE2" stroke-width="1.6"/>
+      <text x="69" y="93" font-size="19" font-weight="700" fill="#E8F3FA">WebScout</text>
+      <text x="69" y="112" font-size="12.5" fill="#AAC6D3">C++20 · crawl, index &amp; rank</text>
+      <text x="69" y="151" font-size="19" font-weight="700" fill="#E8F3FA">ARFusion Commerce</text>
+      <text x="69" y="170" font-size="12.5" fill="#AAC6D3">MERN · full-stack architecture</text>
+      <g font-family="Consolas,monospace" font-size="11" fill="#91D6E4">
+        <rect x="428" y="77" width="76" height="24" rx="5" fill="#152D43" stroke="#3D6881"/><text x="466" y="92.5" text-anchor="middle">C++20</text>
+        <rect x="428" y="135" width="76" height="24" rx="5" fill="#152D43" stroke="#3D6881"/><text x="466" y="150.5" text-anchor="middle">MERN</text>
+      </g>
+      <rect x="511" y="37" width="4" height="10" rx="1" fill="#70D6E4" class="cursor"/>
+    </g>
+    <!-- Quiet traces and orbit paths around an original robotic figure. -->
+    <g fill="none" stroke-linecap="round">
+      <circle cx="724" cy="113" r="97" stroke="#42667E" stroke-dasharray="2 7"/>
+      <circle cx="724" cy="113" r="84" stroke="#34566C"/>
+      <g class="orbit">
+        <circle cx="724" cy="113" r="103" stroke="#65D1E5" stroke-dasharray="43 604" stroke-width="2.2"/>
+        <circle cx="724" cy="113" r="103" stroke="#4B8CD6" stroke-dasharray="12 635" stroke-dashoffset="-325" stroke-width="2.2"/>
+        <circle cx="827" cy="113" r="3" stroke="#91E6EE" fill="#91E6EE"/>
+      </g>
+      <g class="orbit-back">
+        <circle cx="724" cy="113" r="91" stroke="#7DA6BD" stroke-opacity=".6" stroke-dasharray="29 543"/>
+        <circle cx="724" cy="22" r="2.2" fill="#80D4E2" stroke="none"/>
+      </g>
+      <path d="M551 81H592L615 104H629M551 154H589L612 132H629M819 113H848L869 92H939M832 148H868L896 176H939" stroke="#315870"/>
+      <path d="M551 81H592L615 104H629M819 113H848L869 92H939" stroke="#6DCEE2" stroke-width="1.8" class="trace2"/>
+    </g>
+    <g fill="#6DCEE2" class="pulse"><circle cx="551" cy="81" r="2.5"/><circle cx="551" cy="154" r="2.5"/><circle cx="939" cy="92" r="2.5"/><circle cx="939" cy="176" r="2.5"/></g>
+    <!-- Robot: dimensional metal shell, recessed visor, animated eyes. -->
+    <g class="float">
+      <path d="M689 170L690 155H758L759 170L791 181L814 207H634L657 181Z" fill="#122A3C" stroke="#527B92" stroke-width="1.3"/>
+      <path d="M661 183L690 174H758L787 183L799 197H649Z" fill="url(#side)" stroke="#6A91A5" stroke-width=".8"/>
+      <path d="M690 175H758L746 196H702Z" fill="#0C1C2A" stroke="#35566A"/>
+      <path d="M708 183H740" stroke="#63D8E6" stroke-width="2.2" stroke-linecap="round" class="pulse"/>
+      <path d="M651 87L661 75V141L651 133Z" fill="url(#side)" stroke="#6B94AA"/>
+      <path d="M797 87L787 75V141L797 133Z" fill="url(#side)" stroke="#6B94AA"/>
+      <rect x="648" y="96" width="8" height="28" rx="3" fill="#11283A" stroke="#577B92"/>
+      <rect x="792" y="96" width="8" height="28" rx="3" fill="#11283A" stroke="#577B92"/>
+      <path d="M664 64L687 48H761L784 64L791 85V138L769 159H679L657 138V85Z" fill="url(#steel)" stroke="#92B5C9" stroke-width="1.2"/>
+      <path d="M664 64L687 48H761L784 64L773 76H675Z" fill="#89A9BD" fill-opacity=".29"/>
+      <path d="M657 85L675 76L664 91V132L679 159L657 138Z" fill="#254457" stroke="#52798F" stroke-width=".75"/>
+      <path d="M791 85L773 76L784 91V132L769 159L791 138Z" fill="#254457" stroke="#52798F" stroke-width=".75"/>
+      <path d="M695 55H753L763 66H685Z" fill="#17364A" stroke="#527B92"/>
+      <path d="M712 60H736" stroke="#6DD9E4" stroke-width="2.2" stroke-linecap="round" class="pulse"/>
+      <path d="M672 90L686 80H762L776 90V131L764 143H684L672 131Z" fill="url(#visor)" stroke="#BCD4DC" stroke-width="1.5"/>
+      <path d="M678 91L688 86H760L770 91" fill="none" stroke="#6A95AE" stroke-opacity=".65"/>
+      <g class="eyes" fill="url(#electric)" filter="url(#glow)">
+        <path d="M684 106L694 101H710L716 107L713 117H690L684 113Z"/>
+        <path d="M764 106L754 101H738L732 107L735 117H758L764 113Z"/>
+      </g>
+      <g clip-path="url(#visorClip)">
+        <rect x="670" y="91" width="108" height="3" fill="#97EDF3" class="visor-scan" opacity="0"/>
+        <path d="M672 124H776" stroke="#315568" stroke-opacity=".35"/>
+      </g>
+      <path d="M702 133H746" stroke="#46687B" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M716 133H732" stroke="#7ED7E0" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M686 151H762" stroke="#28495E"/>
+      <circle cx="679" cy="150" r="2" fill="#88ACBD"/><circle cx="769" cy="150" r="2" fill="#88ACBD"/>
+    </g>
+    <g fill="none" stroke="#8BCDDC" stroke-opacity=".55" stroke-width="1.3"><path d="M18 40V18H40M920 18H942V40M18 186V208H40M920 208H942V186"/></g>
+  </g>
+  <rect x="1" y="1" width="958" height="224" rx="15" fill="none" stroke="#426278" stroke-width="1"/>
+</svg>

@@ -49,3 +49,12 @@ The bundled avatar is the account's public GitHub photo and the Manipal logo
 is from the [university website](https://jaipur.manipal.edu/).
 The technology logos identify the technologies; all trademarks belong to
 their respective owners.
+
+## Robotics theme
+
+The original animated banner is `assets/robotics-header.svg`. Its colors,
+robot shapes, and CSS keyframes are editable in the SVG source. It is a
+standalone illustration rather than a screenshot of the profile. The
+robotics illustration supports reduced-motion preferences and has no
+JavaScript or external resources; actual project descriptions and statistics
+remain editable Markdown.

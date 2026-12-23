@@ -25,6 +25,11 @@ doc=ET.fromstring(svg)
 ns={"s":"http://www.w3.org/2000/svg"}
 assert len(doc.findall(".//s:rect/s:title",ns))==len(stats["daily"])
 assert not doc.findall(".//s:script",ns)
-for file in ("avatar.jpeg","muj-logo.png","contribution-calendar.svg"):
+for file in ("avatar.jpeg","muj-logo.png","contribution-calendar.svg","robotics-header.svg"):
     assert (root/"assets"/file).is_file(), file
+banner=(root/"assets/robotics-header.svg").read_text()
+banner_doc=ET.fromstring(banner)
+assert not banner_doc.findall(".//s:script",ns)
+assert "@keyframes" in banner and "prefers-reduced-motion" in banner
+assert "./assets/robotics-header.svg" in readme
 print(f"PASS: Editable Markdown ({badge_count} technology badges), live stats, 12-month calendar, preservation of user edits.")
