@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/robotics-header.svg" width="100%" alt="Animated robotics-themed engineering console featuring WebScout and ARFusion Commerce" />
-
-<img src="./assets/avatar.jpeg" width="140" alt="Abu Rahat Barbhuiya's GitHub profile photo" />
+<img src="./assets/robotics-header.svg" width="100%" alt="Abu Rahat Barbhuiya’s round GitHub profile photo in an animated robotics-themed engineering console featuring WebScout and ARFusion Commerce" />
 
 # Abu Rahat Barbhuiya
 

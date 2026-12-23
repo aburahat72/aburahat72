@@ -52,8 +52,13 @@ their respective owners.
 
 ## Robotics theme
 
-The original animated banner is `assets/robotics-header.svg`. Its colors,
-robot shapes, and CSS keyframes are editable in the SVG source. It is a
+The original animated banner is generated from `assets/robotics-header.svg.in`.
+Its colors, robot shapes, circular portrait frame, and CSS keyframes are
+editable in that template. To replace the photo, update `assets/avatar.jpeg`
+with a JPEG, adjust the image crop in the template if necessary, then run
+`python3 scripts/render_banner.py`. Commit the template and generated SVG.
+The photo is embedded so GitHub can render it inside the SVG without loading
+external resources. It is a
 standalone illustration rather than a screenshot of the profile. The
 robotics illustration supports reduced-motion preferences and has no
 JavaScript or external resources; actual project descriptions and statistics

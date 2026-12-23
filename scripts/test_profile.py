@@ -5,6 +5,7 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from render_stats import START, END, update_marked_block, statistics_block, calendar_svg
+from render_banner import render_banner
 root=Path(__file__).resolve().parents[1]
 stats=json.loads((root/"assets/stats.json").read_text())
 readme=(root/"README.md").read_text()
@@ -28,7 +29,10 @@ assert not doc.findall(".//s:script",ns)
 for file in ("avatar.jpeg","muj-logo.png","contribution-calendar.svg","robotics-header.svg"):
     assert (root/"assets"/file).is_file(), file
 banner=(root/"assets/robotics-header.svg").read_text()
+assert banner==render_banner()
 banner_doc=ET.fromstring(banner)
+portrait=banner_doc.find(".//s:image",ns)
+assert portrait is not None and portrait.get("{http://www.w3.org/1999/xlink}href","").startswith("data:image/jpeg;base64,")
 assert not banner_doc.findall(".//s:script",ns)
 assert "@keyframes" in banner and "prefers-reduced-motion" in banner
 assert "./assets/robotics-header.svg" in readme
