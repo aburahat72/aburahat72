@@ -1,0 +1,60 @@
+name: Refresh and validate profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  pull_request:
+    paths:
+      - README.md
+      - 'assets/**'
+      - 'scripts/**'
+      - '.github/workflows/refresh-profile.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-readme-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate editable profile
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reproduce managed statistics
+        run: |
+          python3 scripts/render_stats.py
+          python3 scripts/test_profile.py
+          git diff --exit-code -- README.md assets/contribution-calendar.svg
+
+  refresh:
+    name: Refresh public contribution statistics
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch public GitHub data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stats.py
+      - name: Render only the marked statistics section
+        run: |
+          python3 scripts/render_stats.py
+          python3 scripts/test_profile.py
+      - name: Commit updated statistics if changed
+        run: |
+          if git diff --quiet -- README.md assets/stats.json assets/contribution-calendar.svg; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/stats.json assets/contribution-calendar.svg
+          git commit -m 'chore: refresh public profile statistics'
+          git push
