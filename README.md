@@ -31,18 +31,18 @@ I build backend systems, full-stack web applications, real-time features, and a 
 <!-- PROFILE-STATS:START -->
 | Total contributions | Last 12 months | Public repositories | Repository stars | Followers |
 | :---: | :---: | :---: | :---: | :---: |
-| **169** | **142** | **14** | **14** | **3** |
+| **174** | **147** | **14** | **14** | **3** |
 
 ### Yearly Contributions
 
 | Calendar year | Contributions |
 | :---: | ---: |
-| 2026 | 142 |
+| 2026 | 147 |
 | 2025 | 24 |
 | 2024 | 0 |
 | 2023 | 3 |
 
-<sub>Public GitHub contributions · Updated 2026-12-23 · Refreshed daily by GitHub Actions.</sub>
+<sub>Public GitHub contributions · Updated 2026-12-24 · Refreshed daily by GitHub Actions.</sub>
 <!-- PROFILE-STATS:END -->
 
 <p align="center">
